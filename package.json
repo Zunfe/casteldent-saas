@@ -1,0 +1,15 @@
+{
+  "name": "casteldent-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma SaaS para microcomercios - caso Casteldent Clínica Odontológica",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
