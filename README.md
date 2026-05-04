@@ -44,11 +44,9 @@ casteldent-saas/
 ## Módulos funcionales
 
 1. **Inventario**: crear, editar, eliminar y listar productos con nombre, stock, proveedor, lote y vencimiento.
-2. **Stock**: entradas, salidas e historial de movimientos.
-3. **Proveedores**: CRUD completo.
-4. **Ventas**: registro de ventas, descuento automático de stock e historial.
-5. **Alertas**: bajo stock, próximos a vencer y vencidos.
-6. **Analítica**: inventario total, ingresos, ventas, productos críticos y mayor rotación.
+2. **Proveedores**: CRUD completo.
+3. **Ventas**: registro de ventas, descuento automático de stock e historial.
+4. **Alertas**: bajo stock, próximos a vencer y vencidos.
 
 ## Requisitos
 
@@ -157,18 +155,7 @@ git push -u origin main
 
 - Separación frontend/backend.
 - Controladores, rutas, servicios y middlewares separados.
-- Validación con Zod.
 - Manejo centralizado de errores.
-- Rate limit y Helmet.
 - Transacciones Firestore en ventas y movimientos de stock.
 - UI responsive tipo dashboard profesional.
-- Dockerización para entorno local.
 
-## Siguiente mejora recomendada
-
-- Login completo con Firebase Auth.
-- Roles: administrador, auxiliar, odontólogo.
-- Multi-tenant real por `tenantId` para operar varios microcomercios.
-- Importación de ventas desde Excel/CSV.
-- Predicción de demanda con datos históricos.
-- Despliegue en Cloud Run, Render, Railway o Firebase Hosting.
